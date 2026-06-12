@@ -1,0 +1,23 @@
+{
+  "name": "qwen-qianwen-artlab-console",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3018",
+    "build": "next build",
+    "start": "next start -p 3018",
+    "typecheck": "tsc --noEmit",
+    "gen:svgs": "node scripts/gen-svgs-index.js"
+  },
+  "dependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {},
+  "description": "Qwen Art Lab interactive advertising console with login, browser-like tabs, 15 pages and multimodal API settings."
+}
